@@ -8,9 +8,13 @@ namespace persistenceAPI {
     class $modify(PAKeyframeObject, KeyframeObject) {
     public:
         struct Fields {
-            float m_unk188 = 0.f;
-            float m_unk190 = 0.f;
+            cocos2d::CCPoint m_unk188;
+            cocos2d::CCPoint m_unk190;
         };
+        Fields& getFields() {
+            static std::unordered_map<PAKeyframeObject*, Fields> s_fieldsMap;
+            return s_fieldsMap[this];
+        }
     protected:
         friend void operator>>(persistenceAPI::Stream& i_stream, PAKeyframeObject& o_value);
         friend void operator<<(persistenceAPI::Stream& o_stream, PAKeyframeObject& i_value);
