@@ -46,6 +46,10 @@ namespace persistenceAPI {
             double m_maybeSlidingTime = 0.0;
             double m_maybeSlidingStartTime = 0.0;
             bool m_platformerMovingLeft = false;
+            bool m_platformerMovingRight = false;
+            bool m_isSlidingRight = false;
+            double m_maybeChangedDirectionAngle = 0.0;
+            bool m_jumpPadRelated = false;
         };
 
     protected:
