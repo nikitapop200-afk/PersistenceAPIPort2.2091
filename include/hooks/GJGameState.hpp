@@ -49,6 +49,7 @@ namespace persistenceAPI {
         bool m_unkBool3 = false;
         int m_unkInt1 = 0;
         int m_unkInt2 = 0;
+        double m_unkDouble3 = 0.0;
     };
         Fields& getFields() {
             static std::unordered_map<PAGJGameState*, Fields> s_fieldsMap;
