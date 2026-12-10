@@ -42,6 +42,8 @@ jobs:
         run: |
           find . -type f \( -name '*.hpp' -o -name '*.h' -o -name '*.cpp' \) \
             -exec sed -i 's/\bgd::/std::/g' {} +
+          find src -type f -name '*.cpp' \
+            -exec sed -i 's/\bm_unk074\b/m_unusedKey285/g; s/\bm_unkFloat3\b/m_startOrder/g' {} +
           sed -i 's/2\.2081/2.2091/g' mod.json || true
 
       - name: Build the mod
