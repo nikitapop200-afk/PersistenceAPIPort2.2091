@@ -42,10 +42,7 @@ jobs:
         run: |
           find . -type f \( -name '*.hpp' -o -name '*.h' -o -name '*.cpp' \) \
             -exec sed -i 's/\bgd::/std::/g' {} +
-          find src -type f -name '*.cpp' \
-            -exec sed -i 's/\bm_unk074\b/m_unusedKey285/g; s/\bm_unkFloat3\b/m_startOrder/g' {} +
-          find src -type f -name '*.cpp' \
-            -exec sed -i 's/\bm_unkBool1\b/m_justStarted/g; s/\bm_unkBool2\b/m_stopped/g; s/\bm_unkBool3\b/m_paused/g; s/\bm_unkBool4\b/m_pausePending/g' {} +
+          sed -i 's/offsetof(PA\([A-Za-z]*\),/offsetof(\1,/g' src/hooks/*.cpp
           sed -i 's/2\.2081/2.2091/g' mod.json || true
 
       - name: Build the mod
