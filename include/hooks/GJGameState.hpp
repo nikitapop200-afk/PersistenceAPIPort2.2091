@@ -5,7 +5,44 @@
 #include "../import_export.hpp"
 
 namespace persistenceAPI {
-    class $modify(PAGJGameState, GJGameState) {
+    class $modify(PAGJGameState, GJGameState) {public:
+    struct Fields {
+        cocos2d::CCPoint m_unkPoint1;
+        cocos2d::CCPoint m_unkPoint2;
+        cocos2d::CCPoint m_unkPoint3;
+        cocos2d::CCPoint m_unkPoint4;
+        cocos2d::CCPoint m_unkPoint5;
+        cocos2d::CCPoint m_unkPoint6;
+        cocos2d::CCPoint m_unkPoint7;
+        cocos2d::CCPoint m_unkPoint8;
+        cocos2d::CCPoint m_unkPoint9;
+        cocos2d::CCPoint m_unkPoint10;
+        cocos2d::CCPoint m_unkPoint11;
+        cocos2d::CCPoint m_unkPoint12;
+        cocos2d::CCPoint m_unkPoint13;
+        cocos2d::CCPoint m_unkPoint14;
+        cocos2d::CCPoint m_unkPoint15;
+        cocos2d::CCPoint m_unkPoint16;
+        cocos2d::CCPoint m_unkPoint17;
+        cocos2d::CCPoint m_unkPoint18;
+        cocos2d::CCPoint m_unkPoint19;
+        cocos2d::CCPoint m_unkPoint20;
+        cocos2d::CCPoint m_unkPoint21;
+        cocos2d::CCPoint m_unkPoint22;
+        cocos2d::CCPoint m_unkPoint23;
+        cocos2d::CCPoint m_unkPoint24;
+        cocos2d::CCPoint m_unkPoint25;
+        cocos2d::CCPoint m_unkPoint26;
+        cocos2d::CCPoint m_unkPoint27;
+        cocos2d::CCPoint m_unkPoint28;
+        cocos2d::CCPoint m_unkPoint29;
+        cocos2d::CCPoint m_unkPoint30;
+        bool m_unkBool1 = false;
+        bool m_unkBool2 = false;
+        bool m_unkBool3 = false;
+        int m_unkInt1 = 0;
+        int m_unkInt2 = 0;
+    };
     protected:
         friend void operator>>(persistenceAPI::Stream& i_stream, PAGJGameState& o_value);
         friend void operator<<(persistenceAPI::Stream& o_stream, PAGJGameState& i_value);
