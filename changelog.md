@@ -1,3 +1,7 @@
+## v1.3.0
+
+- Added support for 2.2091
+
 ## v1.2.0
 
 - Added support for 2.2081 (thanks a lot to Kevadroz for most of the work)
