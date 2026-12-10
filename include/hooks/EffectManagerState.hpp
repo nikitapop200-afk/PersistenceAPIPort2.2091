@@ -12,6 +12,11 @@ namespace persistenceAPI {
                 std::vector<CAState> m_unkVecCAState;
                 std::vector<PulseEffectAction> m_unkVecPulseEffectAction;
             };
+        Fields& getFields() {
+            static std::unordered_map<PAEffectManagerState*, Fields> s_fieldsMap;
+            return s_fieldsMap[this];
+        }
+
     protected:
         friend void operator>>(persistenceAPI::Stream& i_stream, PAEffectManagerState& o_value);
         friend void operator<<(persistenceAPI::Stream& o_stream, PAEffectManagerState& i_value);
