@@ -37,6 +37,7 @@ namespace persistenceAPI {
         cocos2d::CCPoint m_unkPoint28;
         cocos2d::CCPoint m_unkPoint29;
         cocos2d::CCPoint m_unkPoint30;
+        std::unordered_map<int, std::vector<int>> m_unkUMap8;
         bool m_unkBool1 = false;
         bool m_unkBool2 = false;
         bool m_unkBool3 = false;
