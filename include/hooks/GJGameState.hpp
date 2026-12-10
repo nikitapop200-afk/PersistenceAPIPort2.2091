@@ -44,6 +44,10 @@ namespace persistenceAPI {
         int m_unkInt1 = 0;
         int m_unkInt2 = 0;
     };
+        Fields& getFields() {
+            static std::unordered_map<PAGJGameState*, Fields> s_fieldsMap;
+            return s_fieldsMap[this];
+        }
     protected:
         friend void operator>>(persistenceAPI::Stream& i_stream, PAGJGameState& o_value);
         friend void operator<<(persistenceAPI::Stream& o_stream, PAGJGameState& i_value);
