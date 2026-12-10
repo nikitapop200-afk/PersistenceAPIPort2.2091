@@ -6,6 +6,10 @@
 
 namespace persistenceAPI {
     class $modify(PACCNode, cocos2d::CCNode) {
+    public:
+        struct Fields {
+            bool m_bUnkBool2 = false;
+    };
     protected:
         friend void operator>>(persistenceAPI::Stream& i_stream, PACCNode& o_value);
         friend void operator<<(persistenceAPI::Stream& o_stream, PACCNode& i_value);
