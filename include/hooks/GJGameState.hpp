@@ -37,6 +37,9 @@ namespace persistenceAPI {
         cocos2d::CCPoint m_unkPoint28;
         cocos2d::CCPoint m_unkPoint29;
         cocos2d::CCPoint m_unkPoint30;
+        std::vector<float> m_unkVecFloat1;
+        cocos2d::CCPoint m_cameraPosition2;
+        cocos2d::CCPoint m_unkPoint32;
         cocos2d::CCPoint m_unkPoint34;
         std::map<std::pair<GJGameEvent, int>, std::vector<EventTriggerInstance>> m_unkMapPairGJGameEventIntVectorEventTriggerInstance;
         std::map<std::pair<GJGameEvent, int>, int> m_unkMapPairGJGameEventIntInt;
