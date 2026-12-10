@@ -45,6 +45,7 @@ jobs:
           sed -i 's/offsetof(PA\([A-Za-z]*\),/offsetof(\1,/g' src/hooks/*.cpp
           sed -i 's/offsetof(DynamicObjectAction, m_gameObject8)/offsetof(DynamicObjectAction, m_maxYObject)/g' src/hooks/DynamicObjectAction.cpp
           sed -i 's/offsetof(KeyframeObject, m_unk1a8)/offsetof(KeyframeObject, m_rotation)/g; s/offsetof(KeyframeObject, m_unk1b8)/offsetof(KeyframeObject, m_opacity)/g' src/hooks/KeyframeObject.cpp
+          sed -E -i 's/\b(o_value|i_value)\.(unk_584|m_unk3d0|m_unk3e0|m_unk3e1|m_slopeFlipGravityRelated|m_isBallRotating2|m_padRingRelated|m_maybeIsFalling|m_isOnGround3|m_ringJumpRelated|m_ringRelatedSet|m_maybeSpriteRelated|m_landParticleRelatedY|m_stateRingJump2|m_maybeTouchedBreakableBlock|m_maybeUpsideDownSlope|m_reverseRelated|m_maybeReverseAcceleration|m_xVelocityRelated2)\b/\1.m_fields->\2/g' src/hooks/PlayerCheckpoint.cpp
           sed -E -i 's/PlayLayer::init\(([^,]+), [^,]+, /PlayLayer::init(\1, /g' src/hooks/PlayLayer.cpp
           sed -E -i 's/(init\s*\(\s*[^,]+,\s*)[^,]+,/\1/' include/hooks/PlayLayer.hpp
           sed -i 's/\bo_value\.m_unkPoint\([0-9]\+\)/o_value.m_fields->m_unkPoint\1/g; s/\bi_value\.m_unkPoint\([0-9]\+\)/i_value.m_fields->m_unkPoint\1/g' src/hooks/GJGameState.cpp
