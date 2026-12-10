@@ -27,6 +27,25 @@ namespace persistenceAPI {
             bool m_reverseRelated = false;
             double m_maybeReverseAcceleration = 0.0;
             double m_xVelocityRelated2 = 0.0;
+            bool m_isOnGround2 = false;
+            float m_platformerVelocityRelated = 0.f;
+            bool m_maybeIsBoosted = false;
+            double m_scaleXRelatedTime = 0.0;
+            double m_yVelocityRelated3 = 0.0;
+            unsigned char m_stateUnk = 0;
+            unsigned char m_stateNoStickX = 0;
+            unsigned char m_stateNoStickY = 0;
+            unsigned char m_stateUnk2 = 0;
+            bool m_maybeStateForce2 = false;
+            double m_scaleXRelated = 0.0;
+            bool m_maybeHasStopped = false;
+            float m_xVelocityRelated = 0.f;
+            double m_maybeSlopeForce = 0.0;
+            double m_physDeltaRelated = 0.0;
+            bool m_isOnGround4 = false;
+            double m_maybeSlidingTime = 0.0;
+            double m_maybeSlidingStartTime = 0.0;
+            bool m_platformerMovingLeft = false;
         };
 
     protected:
