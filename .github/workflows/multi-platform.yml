@@ -43,6 +43,8 @@ jobs:
           find . -type f \( -name '*.hpp' -o -name '*.h' -o -name '*.cpp' \) \
             -exec sed -i 's/\bgd::/std::/g' {} +
           sed -i 's/offsetof(PA\([A-Za-z]*\),/offsetof(\1,/g' src/hooks/*.cpp
+          sed -i 's/offsetof(DynamicObjectAction, m_gameObject8)/offsetof(DynamicObjectAction, m_maxYObject)/g' src/hooks/DynamicObjectAction.cpp
+          sed -i 's/offsetof(KeyframeObject, m_unk1a8)/offsetof(KeyframeObject, m_rotation)/g; s/offsetof(KeyframeObject, m_unk1b8)/offsetof(KeyframeObject, m_opacity)/g' src/hooks/KeyframeObject.cpp
           sed -i 's/\bo_value\.m_unkPoint\([0-9]\+\)/o_value.m_fields->m_unkPoint\1/g; s/\bi_value\.m_unkPoint\([0-9]\+\)/i_value.m_fields->m_unkPoint\1/g' src/hooks/GJGameState.cpp
           sed -i 's/o_value\.m_fields->m_unkPoint3\([0-9]\)/o_value.m_unkPoint3\1/g; s/i_value\.m_fields->m_unkPoint3\([0-9]\)/i_value.m_unkPoint3\1/g' src/hooks/GJGameState.cpp
           sed -i 's/\bo_value\.m_unkBool\([123]\b\)/o_value.m_fields->m_unkBool\1/g; s/\bi_value\.m_unkBool\([123]\b\)/i_value.m_fields->m_unkBool\1/g' src/hooks/GJGameState.cpp
