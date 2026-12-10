@@ -5,7 +5,13 @@
 #include "../import_export.hpp"
 
 namespace persistenceAPI {
+
     class $modify(PAEffectManagerState, EffectManagerState) {
+        public:
+            struct Fields {
+                std::vector<CAState> m_unkVecCAState;
+                std::vector<PulseEffectAction> m_unkVecPulseEffectAction;
+            };
     protected:
         friend void operator>>(persistenceAPI::Stream& i_stream, PAEffectManagerState& o_value);
         friend void operator<<(persistenceAPI::Stream& o_stream, PAEffectManagerState& i_value);
